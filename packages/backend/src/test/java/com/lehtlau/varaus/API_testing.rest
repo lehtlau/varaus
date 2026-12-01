@@ -1,0 +1,107 @@
+### https://marketplace.visualstudio.com/items?itemName=humao.rest-client
+### Admin login
+# @name login
+POST http://localhost:8080/api/login HTTP/1.1
+Content-Type: application/json
+
+{
+    "username": "admin",
+    "password": "admin123"
+}
+
+### Register a new user as admin
+POST http://localhost:8080/api/auth/reg HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer {{login.response.body.token}}
+
+{
+    "username": "testuser",
+    "name": "Test User",
+    "email": "testuser@example.com",
+    "password": "password123"
+}
+
+### Login with the new user
+POST http://localhost:8080/api/login HTTP/1.1
+Content-Type: application/json
+
+{
+    "username": "testuser",
+    "password": "password123"
+}
+
+### Register a client as admin
+POST http://localhost:8080/api/auth/reg HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer {{login.response.body.token}}
+
+{
+    "username": "testclient",
+    "name": "Test Client",
+    "email": "testclient@example.com",
+    "password": "password123",
+    "role": "CLIENT"
+}
+
+### Login as the client
+# @name clientLogin
+POST http://localhost:8080/api/login HTTP/1.1
+Content-Type: application/json
+
+{
+    "username": "testclient",
+    "password": "password123"
+}
+
+### Create a site as the client (jobStartTime/jobEndTime are optional)
+# @name site
+POST http://localhost:8080/api/sites HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer {{clientLogin.response.body.token}}
+
+{
+    "name": "Office",
+    "address": "Main Street 1"
+}
+
+### Create a job listing for the client's own site
+POST http://localhost:8080/api/sites/{{site.response.body.id}}/jobs HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer {{clientLogin.response.body.token}}
+
+{
+    "type": "cleaning",
+    "jobStartTime": "2026-12-05T08:00:00Z",
+    "jobEndTime": "2026-12-05T12:00:00Z"
+}
+
+### Login as a regular user (registered above as testuser)
+# @name userLogin
+POST http://localhost:8080/api/login HTTP/1.1
+Content-Type: application/json
+
+{
+    "username": "testuser",
+    "password": "password123"
+}
+
+### List available (not yet taken) jobs
+# @name jobs
+GET http://localhost:8080/api/jobs HTTP/1.1
+Authorization: Bearer {{userLogin.response.body.token}}
+
+### Take the first available job (409 if someone already took it)
+POST http://localhost:8080/api/jobs/{{jobs.response.body.$[0].id}}/take HTTP/1.1
+Authorization: Bearer {{userLogin.response.body.token}}
+
+### List the jobs the logged-in worker has taken
+GET http://localhost:8080/api/jobs/mine HTTP/1.1
+Authorization: Bearer {{userLogin.response.body.token}}
+
+### List the client's own sites
+GET http://localhost:8080/api/sites HTTP/1.1
+Authorization: Bearer {{clientLogin.response.body.token}}
+
+### List all jobs (open and taken) for one of the client's sites
+GET http://localhost:8080/api/sites/{{site.response.body.id}}/jobs HTTP/1.1
+Authorization: Bearer {{clientLogin.response.body.token}}
