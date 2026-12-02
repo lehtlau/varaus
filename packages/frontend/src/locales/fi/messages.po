@@ -1,0 +1,615 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-12-01 06:50+0200\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: fi\n"
+
+#. placeholder {0}: workerJobs.length
+#: src/routes/_app/admin/workers/$workerId.tsx:119
+msgid "{0, plural, one {# job taken} other {# jobs taken}}"
+msgstr "{0, plural, one {# otettu työ} other {# otettua työtä}}"
+
+#. placeholder {0}: all.length
+#: src/routes/_app/admin/jobs.tsx:84
+msgid "{0, plural, one {# job} other {# jobs}}"
+msgstr "{0, plural, one {# työ} other {# työtä}}"
+
+#. placeholder {0}: available.data.length
+#: src/routes/_app/jobs.tsx:123
+msgid "{0, plural, one {# open job} other {# open jobs}}"
+msgstr "{0, plural, one {# avoin työ} other {# avointa työtä}}"
+
+#: src/components/AdminJobDialog.tsx:89
+msgid "{name} is now doing this job."
+msgstr "{name} tekee nyt tämän työn."
+
+#: src/components/AdminJobDialog.tsx:102
+msgid "{name} was removed from this job."
+msgstr "{name} poistettiin tästä työstä."
+
+#: src/routes/_app/admin/jobs.tsx:86
+msgid "{openCount, plural, one {# open} other {# open}}"
+msgstr "{openCount, plural, one {# avoin} other {# avointa}}"
+
+#: src/routes/_app/admin/users.tsx:40
+msgid "{roleName} \"{userName}\" created."
+msgstr "{roleName} \"{userName}\" luotu."
+
+#: src/components/JobMap.tsx:155
+msgid "{unplaced, plural, one {# site couldn't be placed on the map} other {# sites couldn't be placed on the map}}"
+msgstr "{unplaced, plural, one {# kohdetta ei voitu sijoittaa kartalle} other {# kohdetta ei voitu sijoittaa kartalle}}"
+
+#: src/components/UserMenu.tsx:87
+msgid "Access"
+msgstr "Käyttöoikeudet"
+
+#: src/components/UserMenu.tsx:42
+#: src/components/UserMenu.tsx:58
+msgid "Account"
+msgstr "Tili"
+
+#. placeholder {0}: user.name
+#: src/components/UserMenu.tsx:47
+msgid "Account: {0}"
+msgstr "Tili: {0}"
+
+#: src/lib/roles.ts:40
+msgid "Add workers, clients and other admins."
+msgstr "Lisää työntekijöitä, asiakkaita ja muita ylläpitäjiä."
+
+#: src/routes/_app/client/sites.tsx:77
+msgid "Address"
+msgstr "Osoite"
+
+#: src/lib/roles.ts:95
+msgid "Admin"
+msgstr "Ylläpitäjä"
+
+#: src/routes/_app/admin/clients/$clientId.tsx:89
+msgid "All clients"
+msgstr "Kaikki asiakkaat"
+
+#: src/routes/_app/admin/jobs.tsx:70
+msgid "All jobs across every site. Open an unassigned job to see which workers are free."
+msgstr "Kaikki työt kaikilta kohteilta. Avaa vapaa työ nähdäksesi, ketkä työntekijät ovat käytettävissä."
+
+#: src/routes/_app/admin/workers/$workerId.tsx:70
+msgid "All workers"
+msgstr "Kaikki työntekijät"
+
+#: src/components/JobFilters.tsx:166
+msgid "Apply"
+msgstr "Käytä"
+
+#: src/components/AdminJobDialog.tsx:245
+msgid "Assign"
+msgstr "Määritä"
+
+#: src/routes/_app/admin/users.tsx:86
+msgid "At least 6 characters"
+msgstr "Vähintään 6 merkkiä"
+
+#: src/routes/_app/client/sites.tsx:83
+msgid "Available from (optional)"
+msgstr "Käytettävissä alkaen (valinnainen)"
+
+#: src/components/FeaturePill.tsx:23
+msgid "Available functions"
+msgstr "Käytettävissä olevat toiminnot"
+
+#: src/routes/_app/client/jobs.tsx:201
+#: src/routes/_app/jobs.tsx:136
+msgid "Available jobs"
+msgstr "Vapaat työt"
+
+#: src/routes/_app/client/sites.tsx:90
+msgid "Available until (optional)"
+msgstr "Käytettävissä asti (valinnainen)"
+
+#: src/components/AdminJobDialog.tsx:218
+msgid "Available workers"
+msgstr "Vapaat työntekijät"
+
+#: src/lib/roles.ts:86
+msgid "Browse open jobs on a calendar and take them."
+msgstr "Selaa avoimia töitä kalenterista ja ota niitä itsellesi."
+
+#: src/routes/_app/admin/jobs.tsx:129
+#: src/routes/_app/admin/jobs.tsx:130
+#: src/routes/_app/jobs.tsx:163
+#: src/routes/_app/jobs.tsx:164
+msgid "Calendar view"
+msgstr "Kalenterinäkymä"
+
+#: src/components/AdminJobDialog.tsx:155
+msgid "Cancel"
+msgstr "Peruuta"
+
+#: src/components/AdminJobDialog.tsx:136
+msgid "Change"
+msgstr "Vaihda"
+
+#: src/components/UserMenu.tsx:105
+msgid "Change email"
+msgstr "Vaihda sähköposti"
+
+#: src/components/UserMenu.tsx:118
+msgid "Change password"
+msgstr "Vaihda salasana"
+
+#: src/components/JobFilters.tsx:156
+msgid "Clear"
+msgstr "Tyhjennä"
+
+#: src/components/JobMap.tsx:191
+msgid "Click the map to start driving"
+msgstr "Napsauta karttaa aloittaaksesi ajamisen"
+
+#: src/lib/roles.ts:96
+msgid "Client"
+msgstr "Asiakas"
+
+#: src/lib/roles.ts:60
+#: src/routes/_app/admin/clients/index.tsx:39
+msgid "Clients"
+msgstr "Asiakkaat"
+
+#: src/components/AdminJobDialog.tsx:186
+#: src/routes/_app/admin/workers/$workerId.tsx:149
+#: src/routes/_app/client/jobs.tsx:242
+#: src/routes/_app/jobs.tsx:246
+msgid "Close"
+msgstr "Sulje"
+
+#: src/components/JobDetails.tsx:47
+msgid "Could not load the site details."
+msgstr "Kohteen tietoja ei voitu ladata."
+
+#: src/lib/roles.ts:70
+msgid "Create and view the sites you own."
+msgstr "Luo ja tarkastele omia kohteitasi."
+
+#: src/routes/_app/client/jobs.tsx:92
+#: src/routes/_app/client/sites.tsx:100
+msgid "Create site"
+msgstr "Luo kohde"
+
+#: src/routes/_app/admin/users.tsx:49
+#: src/routes/_app/admin/users.tsx:102
+msgid "Create user"
+msgstr "Luo käyttäjä"
+
+#: src/lib/roles.ts:39
+msgid "Create users"
+msgstr "Luo käyttäjiä"
+
+#: src/components/SettingsButton.tsx:31
+msgid "Dark"
+msgstr "Tumma"
+
+#: src/components/SettingsButton.tsx:93
+#: src/components/UserMenu.tsx:127
+msgid "Done"
+msgstr "Valmis"
+
+#: src/routes/_app/client/jobs.tsx:144
+msgid "e.g. cleaning"
+msgstr "esim. siivous"
+
+#: src/components/UserMenu.tsx:81
+#: src/routes/_app/admin/clients/index.tsx:55
+#: src/routes/_app/admin/users.tsx:73
+#: src/routes/_app/admin/workers/index.tsx:54
+msgid "Email"
+msgstr "Sähköposti"
+
+#: src/routes/_app/client/jobs.tsx:159
+msgid "Ends"
+msgstr "Päättyy"
+
+#: src/routes/_app/admin/clients/index.tsx:40
+msgid "Every client with the jobs they have posted with us. Pick a client to see their jobs."
+msgstr "Kaikki asiakkaat ja heidän meille ilmoittamansa työt. Valitse asiakas nähdäksesi hänen työnsä."
+
+#: src/components/AdminJobDialog.tsx:229
+msgid "Every other worker already has a job at this time."
+msgstr "Kaikilla muilla työntekijöillä on jo työ tähän aikaan."
+
+#: src/routes/_app/admin/jobs.tsx:265
+#~ msgid "Every worker already has a job at this time."
+#~ msgstr "Kaikilla työntekijöillä on jo työ tähän aikaan."
+
+#: src/components/JobFilters.tsx:89
+msgid "Filters"
+msgstr "Suodattimet"
+
+#: src/components/JobFilters.tsx:89
+msgid "Filters ({count})"
+msgstr "Suodattimet ({count})"
+
+#: src/routes/_app/admin/workers/index.tsx:39
+msgid "Hours from taken jobs in the previous calendar week (Mon–Sun) and month. Pick a worker to see their calendar."
+msgstr "Otettujen töiden tunnit edelliseltä kalenteriviikolta (ma–su) ja -kuukaudelta. Valitse työntekijä nähdäksesi hänen kalenterinsa."
+
+#: src/lib/roles.ts:85
+#: src/routes/_app/jobs.tsx:109
+msgid "Job calendar"
+msgstr "Työkalenteri"
+
+#: src/components/JobMap.tsx:125
+msgid "Job map. Drive with the arrow keys."
+msgstr "Työkartta. Aja nuolinäppäimillä."
+
+#: src/routes/_app/client/jobs.tsx:139
+msgid "Job posted."
+msgstr "Työ julkaistu."
+
+#: src/components/JobFilters.tsx:49
+msgid "Job types"
+msgstr "Työtyypit"
+
+#: src/lib/roles.ts:76
+#: src/routes/_app/admin/clients/$clientId.tsx:127
+#: src/routes/_app/admin/clients/$clientId.tsx:141
+#: src/routes/_app/admin/clients/index.tsx:61
+#: src/routes/_app/client/jobs.tsx:87
+#: src/routes/_app/client/jobs.tsx:105
+#: src/routes/_app/client/sites.tsx:125
+msgid "Jobs"
+msgstr "Työt"
+
+#: src/routes/_app/client/jobs.tsx:96
+msgid "Jobs are posted for a site. Create a site first."
+msgstr "Työt julkaistaan kohteelle. Luo ensin kohde."
+
+#: src/components/SettingsButton.tsx:72
+msgid "Language"
+msgstr "Kieli"
+
+#: src/routes/_app/admin/workers/$workerId.tsx:108
+#: src/routes/_app/admin/workers/index.tsx:60
+msgid "Last month"
+msgstr "Viime kuu"
+
+#: src/routes/_app/admin/workers/$workerId.tsx:107
+#: src/routes/_app/admin/workers/index.tsx:57
+msgid "Last week"
+msgstr "Viime viikko"
+
+#: src/components/SettingsButton.tsx:30
+msgid "Light"
+msgstr "Vaalea"
+
+#: src/routes/_app/admin/jobs.tsx:124
+#: src/routes/_app/admin/jobs.tsx:125
+#: src/routes/_app/jobs.tsx:168
+#: src/routes/_app/jobs.tsx:169
+msgid "List view"
+msgstr "Listanäkymä"
+
+#: src/routes/_app/admin/jobs.tsx:89
+#: src/routes/_app/admin/workers/$workerId.tsx:121
+#: src/routes/_app/jobs.tsx:125
+msgid "Loading…"
+msgstr "Ladataan…"
+
+#: src/routes/_app/jobs.tsx:174
+#: src/routes/_app/jobs.tsx:175
+msgid "Map view"
+msgstr "Karttanäkymä"
+
+#: src/routes/_app/admin/clients/index.tsx:52
+#: src/routes/_app/admin/users.tsx:66
+#: src/routes/_app/admin/workers/index.tsx:51
+#: src/routes/_app/client/sites.tsx:75
+msgid "Name"
+msgstr "Nimi"
+
+#: src/routes/_app/client/jobs.tsx:133
+msgid "New job"
+msgstr "Uusi työ"
+
+#: src/routes/_app/client/sites.tsx:71
+msgid "New site"
+msgstr "Uusi kohde"
+
+#: src/components/JobCalendar.tsx:57
+msgid "Next month"
+msgstr "Seuraava kuukausi"
+
+#: src/routes/_app/admin/clients/index.tsx:81
+msgid "No clients yet."
+msgstr "Ei vielä asiakkaita."
+
+#: src/components/JobFilters.tsx:50
+msgid "No job types yet."
+msgstr "Ei vielä työtyyppejä."
+
+#: src/components/JobList.tsx:54
+#: src/components/JobMap.tsx:199
+msgid "No jobs match the filters."
+msgstr "Suodattimia vastaavia töitä ei ole."
+
+#: src/components/JobFilters.tsx:64
+msgid "No sites yet."
+msgstr "Ei vielä kohteita."
+
+#: src/routes/_app/client/sites.tsx:115
+msgid "No sites yet. Create your first one."
+msgstr "Ei vielä kohteita. Luo ensimmäinen."
+
+#: src/routes/_app/admin/workers/index.tsx:77
+msgid "No workers yet."
+msgstr "Ei vielä työntekijöitä."
+
+#: src/components/JobMap.tsx:150
+msgid "Only your jobs"
+msgstr "Vain omia töitäsi"
+
+#: src/components/JobDetails.tsx:15
+#: src/routes/_app/admin/clients/$clientId.tsx:128
+#: src/routes/_app/admin/clients/$clientId.tsx:148
+#: src/routes/_app/admin/clients/index.tsx:64
+#: src/routes/_app/admin/jobs.tsx:97
+msgid "Open"
+msgstr "Avoin"
+
+#: src/components/JobDetails.tsx:62
+msgid "Open in maps"
+msgstr "Avaa kartalla"
+
+#: src/routes/_app/jobs.tsx:110
+msgid "Open jobs are shown in orange. Pick one to take it."
+msgstr "Avoimet työt näkyvät oranssina. Valitse työ ottaaksesi sen."
+
+#: src/routes/_app/client/jobs.tsx:225
+msgid "Orange: open · Blue: taken by a worker"
+msgstr "Oranssi: avoin · Sininen: työntekijä ottanut"
+
+#: src/routes/_app/admin/users.tsx:80
+#: src/routes/login.tsx:79
+msgid "Password"
+msgstr "Salasana"
+
+#: src/routes/_app/client/sites.tsx:58
+msgid "Places where work happens. Jobs are always posted for a site."
+msgstr "Paikat, joissa työ tehdään. Työt julkaistaan aina kohteelle."
+
+#: src/routes/_app/client/jobs.tsx:175
+msgid "Post job"
+msgstr "Julkaise työ"
+
+#: src/lib/roles.ts:77
+msgid "Post jobs for your sites and see who took them."
+msgstr "Julkaise töitä kohteillesi ja näe, kuka ne otti."
+
+#: src/routes/_app/client/jobs.tsx:106
+msgid "Post jobs for your sites. Workers pick them up from their calendar."
+msgstr "Julkaise töitä kohteillesi. Työntekijät ottavat ne kalenteristaan."
+
+#: src/components/JobMap.tsx:229
+msgid "Press Enter to open the first job"
+msgstr "Avaa ensimmäinen työ painamalla Enter"
+
+#: src/components/JobCalendar.tsx:47
+msgid "Previous month"
+msgstr "Edellinen kuukausi"
+
+#: src/components/AdminJobDialog.tsx:194
+msgid "Recommend workers"
+msgstr "Suosittele työntekijöitä"
+
+#: src/components/AdminJobDialog.tsx:144
+#: src/components/AdminJobDialog.tsx:164
+msgid "Remove"
+msgstr "Poista"
+
+#: src/components/AdminJobDialog.tsx:169
+msgid "Remove {currentName} from this job? It will be open for anyone to take."
+msgstr "Poistetaanko {currentName} tästä työstä? Työ avautuu kaikkien otettavaksi."
+
+#: src/components/UserMenu.tsx:78
+#: src/routes/_app/admin/users.tsx:89
+msgid "Role"
+msgstr "Rooli"
+
+#: src/lib/roles.ts:47
+msgid "See all jobs and find free workers for open ones."
+msgstr "Näe kaikki työt ja löydä vapaat työntekijät avoimiin töihin."
+
+#: src/lib/roles.ts:61
+msgid "See each client's jobs with us and how many are open."
+msgstr "Näe asiakkaiden työt ja kuinka moni on avoinna."
+
+#: src/lib/roles.ts:54
+msgid "See each worker's hours and their job calendar."
+msgstr "Näe työntekijöiden tunnit ja työkalenterit."
+
+#: src/components/SettingsButton.tsx:37
+#: src/components/SettingsButton.tsx:38
+#: src/components/SettingsButton.tsx:44
+msgid "Settings"
+msgstr "Asetukset"
+
+#: src/routes/_app/jobs.tsx:146
+msgid "Show my jobs"
+msgstr "Näytä omat työni"
+
+#: src/components/JobFilters.tsx:107
+msgid "Show past jobs"
+msgstr "Näytä menneet työt"
+
+#: src/routes/login.tsx:93
+msgid "Sign in"
+msgstr "Kirjaudu sisään"
+
+#: src/routes/login.tsx:60
+msgid "Sign in to continue"
+msgstr "Kirjaudu sisään jatkaaksesi"
+
+#: src/routes/_app.tsx:60
+#: src/routes/_app.tsx:63
+msgid "Sign out"
+msgstr "Kirjaudu ulos"
+
+#: src/routes/login.tsx:67
+msgid "Sign-in failed"
+msgstr "Kirjautuminen epäonnistui"
+
+#: src/routes/_app/dashboard.tsx:29
+msgid "Signed in as {role}. Here is what you can do:"
+msgstr "Olet kirjautunut roolilla {role}. Voit tehdä seuraavaa:"
+
+#: src/components/JobDetails.tsx:38
+#: src/routes/_app/client/jobs.tsx:119
+msgid "Site"
+msgstr "Kohde"
+
+#: src/components/JobMap.tsx:144
+msgid "Site with open jobs"
+msgstr "Kohde, jossa on avoimia töitä"
+
+#: src/components/JobFilters.tsx:63
+#: src/lib/roles.ts:69
+#: src/routes/_app/admin/clients/$clientId.tsx:126
+#: src/routes/_app/admin/clients/index.tsx:58
+#: src/routes/_app/client/sites.tsx:57
+msgid "Sites"
+msgstr "Kohteet"
+
+#: src/routes/_app/jobs.tsx:231
+msgid "Someone else already took this job."
+msgstr "Joku muu ehti jo ottaa tämän työn."
+
+#: src/routes/_app/client/jobs.tsx:151
+msgid "Starts"
+msgstr "Alkaa"
+
+#: src/components/SettingsButton.tsx:32
+msgid "System"
+msgstr "Järjestelmä"
+
+#: src/components/SettingsButton.tsx:68
+msgid "System follows your device's light or dark setting."
+msgstr "Järjestelmä seuraa laitteesi vaalean tai tumman tilan asetusta."
+
+#: src/routes/_app/jobs.tsx:255
+msgid "Take job"
+msgstr "Ota työ"
+
+#: src/components/JobDetails.tsx:17
+#: src/routes/_app/admin/clients/$clientId.tsx:129
+#: src/routes/_app/admin/clients/$clientId.tsx:158
+#: src/routes/_app/admin/jobs.tsx:107
+msgid "Taken"
+msgstr "Varattu"
+
+#: src/routes/_app/client/jobs.tsx:211
+msgid "Taken jobs"
+msgstr "Varatut työt"
+
+#: src/components/AdminJobDialog.tsx:119
+msgid "That worker already has a job at this time."
+msgstr "Tällä työntekijällä on jo työ tähän aikaan."
+
+#: src/components/SettingsButton.tsx:49
+msgid "Theme"
+msgstr "Teema"
+
+#: src/routes/_app/admin/clients/$clientId.tsx:98
+msgid "This client was not found."
+msgstr "Asiakasta ei löytynyt."
+
+#: src/components/UserMenu.tsx:35
+msgid "This function has not been implemented yet"
+msgstr "Tätä toimintoa ei ole vielä toteutettu"
+
+#: src/routes/_app/admin/workers/$workerId.tsx:79
+msgid "This worker was not found."
+msgstr "Työntekijää ei löytynyt."
+
+#: src/components/JobCalendar.tsx:55
+msgid "Today"
+msgstr "Tänään"
+
+#: src/routes/_app/client/jobs.tsx:143
+msgid "Type"
+msgstr "Tyyppi"
+
+#: src/routes/_app/admin/workers/$workerId.tsx:109
+msgid "Upcoming jobs"
+msgstr "Tulevat työt"
+
+#: src/routes/_app/admin/users.tsx:62
+msgid "Used to sign in, must be unique"
+msgstr "Käytetään kirjautumiseen, oltava yksilöllinen"
+
+#: src/components/UserMenu.tsx:84
+#: src/routes/_app/admin/workers/$workerId.tsx:110
+msgid "User ID"
+msgstr "Käyttäjätunnus (ID)"
+
+#: src/components/UserMenu.tsx:75
+#: src/routes/_app/admin/users.tsx:58
+#: src/routes/login.tsx:71
+msgid "Username"
+msgstr "Käyttäjätunnus"
+
+#: src/routes/_app/admin/jobs.tsx:122
+#: src/routes/_app/jobs.tsx:161
+msgid "View"
+msgstr "Näkymä"
+
+#: src/routes/_app/dashboard.tsx:26
+msgid "Welcome, {name}"
+msgstr "Tervetuloa, {name}"
+
+#: src/components/JobDetails.tsx:34
+msgid "When"
+msgstr "Milloin"
+
+#: src/lib/roles.ts:46
+#: src/routes/_app/admin/jobs.tsx:69
+msgid "Work calendar"
+msgstr "Työkalenteri"
+
+#: src/components/AdminJobDialog.tsx:127
+#: src/lib/roles.ts:97
+msgid "Worker"
+msgstr "Työntekijä"
+
+#: src/lib/roles.ts:53
+#: src/routes/_app/admin/workers/index.tsx:38
+msgid "Workers"
+msgstr "Työntekijät"
+
+#: src/routes/_app/admin/users.tsx:50
+msgid "Workers take jobs, clients post sites and jobs, admins manage users."
+msgstr "Työntekijät ottavat töitä, asiakkaat julkaisevat kohteita ja töitä, ylläpitäjät hallitsevat käyttäjiä."
+
+#: src/routes/login.tsx:66
+msgid "Wrong username or password"
+msgstr "Väärä käyttäjätunnus tai salasana"
+
+#: src/routes/_app/jobs.tsx:233
+msgid "You already have a job during this time."
+msgstr "Sinulla on jo työ tähän aikaan."
+
+#: src/routes/_app/jobs.tsx:99
+msgid "You took \"{jobType}\"."
+msgstr "Otit työn \"{jobType}\"."
+
+#: src/components/JobMap.tsx:109
+msgid "Your browser can't show the 3D map (WebGL is not available)."
+msgstr "Selaimesi ei pysty näyttämään 3D-karttaa (WebGL ei ole käytettävissä)."
+
+#: src/routes/_app/client/sites.tsx:109
+msgid "Your sites"
+msgstr "Omat kohteesi"
+
+#: src/components/JobDetails.tsx:13
+msgid "Yours"
+msgstr "Oma"
